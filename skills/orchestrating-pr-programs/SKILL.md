@@ -17,7 +17,7 @@ The program ends when every item and every follow-up fix has merged or stopped, 
    An item owns its files from its start until it merges or stops; when a prerequisite stops, stop the items that build on it.
    When a session asks for a file outside its list, give it only if no other started, unfinished item owns it.
    Follow-up fix sessions start by the same rule.
-3. Brief each session with [session-brief.md](session-brief.md) and everything that brief says the session gets.
+3. Brief each session with [session-brief.md](references/session-brief.md) and everything that brief says the session gets.
    When the host cannot run every session that may start, start the next one whenever a slot frees, never in fixed waves.
 4. A session is idle only when its thread is not running, none of its sub-agents runs, and its last message waits on nothing.
 

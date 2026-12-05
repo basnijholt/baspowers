@@ -98,10 +98,10 @@ npm test 2>&1 | grep 'DEBUG git init'
 
 If something appears during tests but you don't know which test:
 
-Use the bisection script `find-polluter.sh` in this directory:
+From the directory where you run the tests, invoke the [bisection script](../find-polluter.sh) using its path in the skill directory:
 
 ```bash
-bash ./find-polluter.sh '.git' 'src/**/*.test.ts'
+bash /path/to/skills/systematic-debugging/find-polluter.sh '.git' 'src/**/*.test.ts'
 ```
 
 Runs tests one-by-one, stops at first polluter. See script for usage.

@@ -76,13 +76,14 @@ API docs, syntax guides, tool documentation (office docs)
 skills/
   skill-name/
     SKILL.md              # Main reference (required)
-    supporting-file.*     # Only if needed
+    references/           # Supporting docs (optional)
+    scripts/              # Reusable tools (optional)
 ```
 
 **Flat namespace** - all skills in one searchable namespace
 
 **Separate files for:**
-1. **Heavy reference** (100+ lines) - API docs, comprehensive syntax
+1. **Heavy reference** (100+ lines) - API docs, comprehensive syntax. Put reference docs in `references/` so MindRoom can list and read them. Link from `SKILL.md` with a relative path such as `references/api.md`.
 2. **Reusable tools** - Scripts, utilities, templates
 
 **Keep inline:**
@@ -351,7 +352,8 @@ When: All content fits, no heavy reference needed
 ```
 condition-based-waiting/
   SKILL.md    # Overview + patterns
-  example.ts  # Working helpers to adapt
+  scripts/
+    example.ts # Working helpers to adapt
 ```
 When: Tool is reusable code, not just narrative
 
@@ -359,8 +361,9 @@ When: Tool is reusable code, not just narrative
 ```
 pptx/
   SKILL.md       # Overview + workflows
-  pptxgenjs.md   # 600 lines API reference
-  ooxml.md       # 500 lines XML structure
+  references/
+    pptxgenjs.md # 600 lines API reference
+    ooxml.md     # 500 lines XML structure
   scripts/       # Executable tools
 ```
 When: Reference material too large for inline
@@ -594,7 +597,7 @@ the edit itself:
 4. **Layout over length:** on weak models, numbered steps with exact commands
    beat prose with the same content. Cut words, keep the steps.
 
-**Testing methodology:** See [testing-skills-with-subagents.md](testing-skills-with-subagents.md) for the complete testing methodology:
+**Testing methodology:** See [testing-skills-with-subagents.md](references/testing-skills-with-subagents.md) for the complete testing methodology:
 - How to write pressure scenarios
 - Pressure types (time, sunk cost, authority, exhaustion)
 - Plugging holes systematically

@@ -32,6 +32,8 @@ The server watches a directory for HTML files and serves the newest one to the b
 
 ## Starting a Session
 
+The `scripts/` paths in this guide are relative to the `brainstorming` skill directory. Use the full script path when running from your project.
+
 ```bash
 # Start it when a question is clearer shown than told; no approval needed.
 # --open auto-opens their browser on the first screen; --project-dir persists mockups and enables same-port restart.
@@ -277,5 +279,5 @@ If the session used `--project-dir`, mockup files persist in `.baspowers/brainst
 
 ## Reference
 
-- Frame template (CSS reference): `scripts/frame-template.html`
-- Helper script (client-side): `scripts/helper.js`
+- Frame template (CSS reference): [frame-template.html](../scripts/frame-template.html)
+- Helper script (client-side): [helper.js](../scripts/helper.js)

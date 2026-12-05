@@ -26,7 +26,7 @@ Run it last, once everything else is done; checks that wait on shared resources 
 1. **Freeze.** Check out the pushed head in a detached, read-only snapshot outside the live worktree.
 2. **Slice.** Take every file the PR adds or changes, tests included; scanners read each file whole, not as hunks.
    Group the files into slices of related files: one slice for a small PR, otherwise about one per package or concern, and at most six.
-3. **Brief.** Fill in [scanner-brief.md](scanner-brief.md) and append only the project's own must-stay-unchanged rules to its behavior line.
+3. **Brief.** Fill in [scanner-brief.md](references/scanner-brief.md) and append only the project's own must-stay-unchanged rules to its behavior line.
    Mention no earlier rounds, reviews, or known findings, and set no cap on proposals; deduplicate at triage instead.
 4. **Launch the scanners together.** Per slice, one scanner from each model family on the same slice, plus one pair over the whole diff with the duplication scope from the brief.
    If the host cannot run them all at once, start the next one whenever a slot frees, and wait for every report.
@@ -44,8 +44,8 @@ Run it last, once everything else is done; checks that wait on shared resources 
 ## Architecture mode: survey, then refactor programs
 
 1. **Survey.** Pin one SHA in a read-only snapshot.
-   Run one surveyor per area of about 30k lines, plus one whole-codebase surveyor on the two-owners lens, each with [survey-brief.md](survey-brief.md).
-2. **Refute.** For each finding you might launch, a fresh agent from the other model family runs the refuter brief in [survey-brief.md](survey-brief.md).
+   Run one surveyor per area of about 30k lines, plus one whole-codebase surveyor on the two-owners lens, each with [survey-brief.md](references/survey-brief.md).
+2. **Refute.** For each finding you might launch, a fresh agent from the other model family runs the refuter brief in [survey-brief.md](references/survey-brief.md).
    Check each refutation in the code before dropping the finding.
    When a design choice hinges on a cost, measure the real end-to-end path first, not one step of it.
 3. **Select.** Write the ranked list to a file.

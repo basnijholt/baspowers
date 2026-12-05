@@ -260,4 +260,4 @@ the answer, as with any other question.
 A question about a UI topic is not automatically a visual question. "What does personality mean in this context?" is a conceptual question — use the terminal. "Which wizard layout works better?" is a visual question — use the browser.
 
 Before using the companion, read the detailed guide:
-`skills/brainstorming/visual-companion.md`
+[visual-companion.md](references/visual-companion.md).

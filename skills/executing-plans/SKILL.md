@@ -239,7 +239,7 @@ Run `bash ../subagent-driven-development/scripts/review-package PLAN_FILE MERGE_
 **With a subagent tool:** dispatch the reviewer on the most capable
 available model — the whole-branch review is a judgment task — using
 baspowers:requesting-code-review's
-[code-reviewer.md](../requesting-code-review/code-reviewer.md), with the
+[code-reviewer.md](../requesting-code-review/references/code-reviewer.md), with the
 package path as `[DIFF_FILE]`, the plan and spec paths, the plan's Review Focus section
 verbatim if it has one (the input classes and failure modes the plan
 singled out as most likely to bite — the reviewer checks each deliberately), and a
@@ -249,7 +249,7 @@ explicitly; an omitted model inherits the session's, which may not be the
 most capable. This is the one fresh context the whole run buys. Do not
 skip it, and do not replace it with your own read of the diff.
 
-**Without a subagent tool:** read code-reviewer.md and perform that review
+**Without a subagent tool:** read the same template and perform that review
 yourself against the package, as a separate pass after the last task's
 ledger line. Write `Final review: self-review (no subagent tool)` to the
 ledger, and say so in your final message: a self-review by the author is

@@ -40,6 +40,10 @@ Upstream is [obra/superpowers](https://github.com/obra/superpowers) v6.4.2 plus 
 Every upstream skill is renamed from superpowers to baspowers; that rename alone does not count as a change.
 `SKILL.md` size compares word counts with upstream v6.4.2; supporting files are not counted, and the skill body is what loads each time a skill triggers.
 
+Reference docs live in each skill's `references/` directory.
+For Claude Code or direct file access, resolve paths like `references/scanner-brief.md` from that skill's directory.
+In MindRoom, use `skill(action="reference", name="scanning-for-simplifications", path="scanner-brief.md")`; omit `references/` because the tool already looks there.
+
 ### Original to Baspowers (8)
 
 | Skill | What it does |
